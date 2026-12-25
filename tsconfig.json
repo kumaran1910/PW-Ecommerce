@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    // Compile using a modern JavaScript syntax level supported by current Node versions.
+    "target": "ES2022",
+    // Playwright's configuration and tests run as Node.js modules.
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    // Report type errors rather than silently allowing uncertain types.
+    "strict": true,
+    // Skip checking dependency declarations and do not emit JavaScript.
+    "skipLibCheck": true,
+    "noEmit": true,
+    // Provide Node globals and declarations for built-in modules.
+    "types": ["node"]
+  },
+  // Type-check the Playwright configuration and all test support files.
+  "include": ["playwright.config.ts", "tests/**/*.ts"]
+}
